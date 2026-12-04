@@ -8,7 +8,7 @@
       "novolis.time.workday": {
         "type": "Project",
         "dependencies": {
-          "Novolis.Time": "[2026.1.2.1, )"
+          "Novolis.Time": "[2027.0.0.1, )"
         }
       }
     }

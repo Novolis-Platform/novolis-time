@@ -51,4 +51,4 @@ A missing weekday is silence, not a reset.
 
 ## Support
 
-Pre-release `2026.1.*` on GitHub Packages. Issues: [novolis-time](https://github.com/Novolis-Platform/novolis-time/issues).
+Pre-release `2027.0.*` on GitHub Packages. Issues: [novolis-time](https://github.com/Novolis-Platform/novolis-time/issues).

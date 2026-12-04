@@ -71,4 +71,4 @@ Immutable time, workday-calendar, and worktime primitives for Novolis products.
 dotnet test d:\novolis\novolis-time\tests\Novolis.Time.Unit\Novolis.Time.Unit.csproj -p:NovolisUseProjectReferences=true
 ```
 
-Packages publish to GitHub Packages at `2026.1.*`. Consumers use NuGet sources only. Local multi-repository builds use `LibraryReference` or the platform solution.
+Packages publish to GitHub Packages at `2027.0.*`. Consumers use NuGet sources only. Local multi-repository builds use `LibraryReference` or the platform solution.

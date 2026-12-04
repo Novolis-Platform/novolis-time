@@ -43,4 +43,4 @@ An interval must end after it starts on the same local day. Overnight ranges are
 
 ## Support
 
-Pre-release `2026.1.*` on GitHub Packages. Issues: [novolis-time](https://github.com/Novolis-Platform/novolis-time/issues).
+Pre-release `2027.0.*` on GitHub Packages. Issues: [novolis-time](https://github.com/Novolis-Platform/novolis-time/issues).
