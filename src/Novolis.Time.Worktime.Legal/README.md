@@ -14,7 +14,7 @@ Versioned legal messages for worktime values. Evaluators return classifications 
 dotnet add package Novolis.Time.Worktime.Legal
 ```
 
-Requires .NET 10 (`net10.0`) and `Novolis.Time.Worktime`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
+Requires .NET 11 (`net11.0`) and `Novolis.Time.Worktime`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
 
 ## Quick start
 

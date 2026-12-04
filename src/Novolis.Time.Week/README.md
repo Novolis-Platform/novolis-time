@@ -16,7 +16,7 @@ ISO week numbers delegate to `System.Globalization.ISOWeek`. Culture-specific we
 dotnet add package Novolis.Time.Week
 ```
 
-Requires .NET 10 (`net10.0`) and `Novolis.Time`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
+Requires .NET 11 (`net11.0`) and `Novolis.Time`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
 
 ## Quick start
 

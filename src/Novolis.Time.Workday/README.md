@@ -18,7 +18,7 @@ Public holidays are in-code baseline collections for the selected locations, cov
 dotnet add package Novolis.Time.Workday
 ```
 
-Requires .NET 10 (`net10.0`) and `Novolis.Time`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
+Requires .NET 11 (`net11.0`) and `Novolis.Time`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
 
 ## Quick start
 

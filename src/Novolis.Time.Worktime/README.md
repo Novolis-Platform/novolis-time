@@ -14,7 +14,7 @@ Expected versus actual worktime, and flex normalization. Profiles, templates, em
 dotnet add package Novolis.Time.Worktime
 ```
 
-Requires .NET 10 (`net10.0`), `Novolis.Time`, and `Novolis.Time.Workday`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
+Requires .NET 11 (`net11.0`), `Novolis.Time`, and `Novolis.Time.Workday`. Restore from nuget.org + GitHub Packages (`https://nuget.pkg.github.com/Novolis-Platform/index.json`).
 
 ## Quick start
 
